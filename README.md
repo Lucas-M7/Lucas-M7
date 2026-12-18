@@ -1,45 +1,77 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=600&lines=>_+Initialize_Lucas_Mateus.exe;>_Backend_Developer;>_System_Status:_Online" alt="Typing SVG" />
-</div>
+# Lucas Mateus
 
-<br>
+`software developer — backend / APIs / software architecture`
 
-### >_ user_info.json
+I'm a software developer focused on building backend applications and understanding the engineering principles behind reliable software.
 
-```json
-{
-  "name": "Lucas Mateus",
-  "role": "Desenvolvedor Back-End | Estudante de Ciência da Computação",
-  "current_focus": "Criando APIs RESTful com C# e .NET Core",
-  "core_skills": [
-    "C#",
-    "ASP.NET Identity", 
-    "SQL Server",
-    "PostgreSQL",
-    "Software Architecture",
-    "Linux",
-    "Git",
-    "Postman",
-    "Docker"
-  ],
-  "mission": "Me especializar em Back-End",
-  "interest": "Tenho interesse em atuar na área de Cibersegurança futuramente, aprender vários idiomas e conhecer novos lugares"
-}
-```
-### >_ tech_stack.sh
+My main interests are backend development, RESTful APIs, software architecture, database design, automated testing and clean code.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET-000000?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQL_Server-000000?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-    <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-</div>
+I primarily work with C# and .NET, while expanding my knowledge of other technologies. I enjoy turning ideas into practical projects and continuously improving the way I design, build and test software.
 
-### >_ ping_contact.sh
+---
 
-<div align="center">
-  <a href="mailto:lucas015x@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/lucas-mateus-142832286/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</div>
+## Current Focus
+
+- Building RESTful APIs and full-stack applications with **C# and ASP.NET Core**.
+- Learning other tools how **Java and Spring Boot** through practical projects.
+- Improving software architecture, SOLID principles and design patterns.
+- Writing maintainable and testable code.
+- Exploring Docker, Linux and cloud infrastructure.
+- Strengthening computer science and software engineering fundamentals.
+
+---
+
+## Selected Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Burnout Meter](https://github.com/Lucas-M7/Burnout_Meter) | A routine management application that calculates a personal survival score and uses AI to generate personalized recommendations. | .NET, Next.js, PostgreSQL |
+| [B2B Dashboard - API](https://github.com/Lucas-M7/B2BDashboard) | A multi-tenant backend API for B2B customer and sales management, featuring JWT authentication and a lightweight Clean Architecture approach. | C#, .NET |
+| [Noblecut](https://github.com/Lucas-M7/noblecut) | A barber appointment scheduling platform designed to simplify business management and customer scheduling. | C# |
+
+---
+
+## Tech Stack
+
+**Languages**
+
+C# · Java · JavaScript · TypeScript · SQL
+
+**Backend**
+
+.NET · ASP.NET Core · Spring Boot · Node.js · REST APIs · Entity Framework Core
+
+**Databases**
+
+PostgreSQL · SQL Server
+
+**Tools & Infrastructure**
+
+Git · GitHub · Docker · Linux · Postman
+
+**Currently Exploring**
+
+AWS · Software Architecture · Automated Testing · CI/CD
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lucas-M7&show_icons=true&theme=dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-M7&layout=compact&theme=dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Lucas-M7&theme=vue&hide_border=true" />
+</p>
+
+---
+
+## Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/lucas-mateus-142832286/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
