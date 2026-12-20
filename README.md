@@ -1,6 +1,6 @@
 # Lucas Mateus
 
-`software developer — backend / APIs / software architecture`
+`software developer — backend / APIs / AppSec / software architecture`
 
 I'm a software developer focused on building backend applications and understanding the engineering principles behind reliable software.
 
